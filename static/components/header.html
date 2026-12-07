@@ -1,0 +1,50 @@
+<header>
+    <a href="/index.html" class="enlace-logo">
+        <img class="logo" src="/static/img/logo_daivid.png" alt="Logotipo de Confecciones Deivid">
+    </a>
+
+    <nav aria-label="Navegación principal">
+        <input type="checkbox" id="menu">
+
+        <label for="menu" class="menu_icono" aria-label="Abrir o cerrar menú">
+            <i class="bi bi-list icono-abrir"></i>
+            <i class="bi bi-x-lg icono-cerrar"></i>
+        </label>
+
+        <ul class="menu_lista">
+            <li>
+                <a href="/index.html" data-ruta="index.html">
+                    <i class="bi bi-house-door"></i> Inicio
+                </a>
+            </li>
+
+            <!-- Elemento con Submenú Desplegable -->
+            <li class="item_desplegable">
+                <input type="checkbox" id="submenu-productos" class="toggle_submenu">
+                
+                <div class="fila_enlace_submenu">
+                    <a href="/productos.html" data-ruta="productos.html">
+                        <i class="bi bi-bag"></i> Productos
+
+                    <label for="submenu-productos" class="btn_flecha_submenu" aria-label="Desplegar categorías">
+                        <i class="bi bi-chevron-down"></i>
+                    </label>
+                    </a>
+                </div>
+
+                <ul class="submenu_lista">
+                    <li><a href="/categoria.html?tipo=infantil">Pantalones Infantil</a></li>
+                    <li><a href="/categoria.html?tipo=juvenil">Pantalones Juvenil</a></li>
+                    <li><a href="/categoria.html?tipo=grande">Pantalones Grande</a></li>
+                    <li><a href="/categoria.html?tipo=short">Short</a></li>
+                </ul>
+            </li>
+
+            <li>
+                <a href="/nosotros.html" data-ruta="nosotros.html">
+                    <i class="bi bi-people"></i> Nosotros
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>

@@ -1,0 +1,59 @@
+/* =========================================
+   VARIABLES GLOBALES Y RESET
+   ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Paleta Principal */
+    --color-1: #1C3D61;
+    --color-2: #ab7652;
+    --color-3: #293045;
+    --color-4: #BFB1A1;
+    --color-5: #FBFBFB;
+    --color-6: #7ca2cb;
+    --color-7: #a3b7cc;
+    --color-8: #0a0a0a;
+    --color-9: #5B7455;
+    --color-10: #D3D4D2;
+
+    /* Tonos Oscuros y Fondos */
+    --color-a: #132b45;
+    --color-b: #121824;
+    --color-c: #F4EBE3;
+
+    /* Escala de Grises */
+    --gris-100: #F1F5F9;
+    --gris-300: #CBD5E1;
+    --gris-600: #475569;
+
+    /* Tipografías */
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+    --font-ui: 'Space Grotesk', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    font-size: 16px;
+    color: var(--color-8);
+    background-color: var(--color-5);
+    overflow-x: hidden; /* Evita cualquier desplazamiento lateral accidental en móvil */
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    color: var(--color-3);
+}
+
+img, video {
+    max-width: 100%;
+    height: auto;
+}
