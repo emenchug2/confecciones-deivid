@@ -178,8 +178,8 @@ nav a:hover {
    ========================================= */
 .contacto_w {
     position: fixed;
-    bottom: 22px;
-    left: 20px;
+    bottom: 68px;
+    right: 20px;
     z-index: 99;
 }
 
